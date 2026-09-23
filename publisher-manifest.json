@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "14baf8c6dc47c6a872122f5a",
+  "owner": "qpbs6vkgf",
+  "repo": "page-96ce38f9c0d10a996917898b",
+  "title": "WhyGate",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "96ce38f9c0d10a996917898b",
+      "a": "WhyGate",
+      "b": "2027最新官网",
+      "entity": "WhyGate",
+      "brand": "WhyGate",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "e49b4aa2048c541457ebc806e5bb7f01f646905f6ddae1683f6c8206a79e1740",
+      "content": {
+        "primary_entity": "WhyGate",
+        "keyword1": "WhyGate",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择对应客户端，完成订阅导入后即可使用。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求选定套餐，完成订阅配置即可开始使用。",
+          "AI_CLOSING_TITLE": "选对套餐，连接更顺畅",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版与团队版三档订阅，月付与年付两种周期，按设备数量与流量规模灵活选择。旗舰版支持 5 台设备同时在线并配备 IPLC 专线，适合多设备家庭与游戏加速场景。",
+          "AI_FEATURES_INTRO": "从套餐选择、设备需求与订阅周期三个角度了解 WhyGate 的使用方式。",
+          "AI_FEATURES_TITLE": "套餐与订阅要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB、支持 3 台设备，旗舰版每月 300GB、支持 5 台设备，团队版每月 1000GB、支持 20 台设备，按人数与用量对应选择。",
+          "AI_FEATURE_TEXT_2": "手机、平板与电脑分别安装对应客户端，同一订阅可在套餐允许的设备数量内使用，超出后需升级套餐或调整登录设备。",
+          "AI_FEATURE_TEXT_3": "月付适合短期使用，年付更省，基础版年付 ¥150、旗舰版年付 ¥350、团队版年付 ¥850，长期使用可优先考虑年付。",
+          "AI_FEATURE_TITLE_1": "套餐按流量与设备分档",
+          "AI_FEATURE_TITLE_2": "多设备需匹配订阅上限",
+          "AI_FEATURE_TITLE_3": "月付年付按周期选择",
+          "AI_GUIDE_INTRO": "三步完成 WhyGate 的订阅与配置。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "WhyGate 是面向海外网络访问的加速服务，提供基础版、旗舰版与团队版三档订阅。按设备数量与每月流量选择套餐，再依照对应客户端文档配置订阅，即可在手机、电脑等设备上使用。",
+          "AI_HERO_SUBTITLE": "按需选套餐，多设备流畅加速",
+          "AI_HIGHLIGHT_1": "三档套餐按设备与流量区分",
+          "AI_HIGHLIGHT_2": "旗舰版 IPLC 专线游戏优化",
+          "AI_HIGHLIGHT_3": "月付年付灵活切换",
+          "AI_PLANS_INTRO": "基础版每月 100GB 支持 3 台设备，旗舰版每月 300GB 支持 5 台设备并含 IPLC 专线，团队版每月 1000GB 支持 20 台设备。年付分别为 ¥150、¥350、¥850，可按设备数量与流量需求对比选择。",
+          "AI_PLANS_TITLE": "对比三档订阅",
+          "AI_STEP_TEXT_1": "先确认需要同时在线的设备数量和每月大致流量，再对照基础版、旗舰版与团队版选择合适的套餐。",
+          "AI_STEP_TEXT_2": "查看所选套餐的设备上限与节点类型，确认系统版本与客户端是否满足基本运行要求。",
+          "AI_STEP_TEXT_3": "按照 WhyGate 客户端文档导入订阅信息，检查节点延迟后即可开始使用。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "WhyGate 订阅加速服务",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制、套餐切换与付费周期。",
+          "AI_FAQ_QUESTION_1": "WhyGate 各套餐支持几台设备同时在线？",
+          "AI_FAQ_ANSWER_1": "基础版支持 3 台设备同时在线，旗舰版支持 5 台，团队版支持 20 台。若需要在多台设备间切换使用，可根据实际设备数量选择更高档位。",
+          "AI_FAQ_QUESTION_2": "按年付与按月付有什么区别？",
+          "AI_FAQ_ANSWER_2": "按年付相比月付有价格优惠，基础版年付 ¥150/年，旗舰版年付 ¥350/年，团队版年付 ¥850/年。适合长期稳定使用的用户。",
+          "AI_FAQ_QUESTION_3": "订阅链接如何导入客户端？",
+          "AI_FAQ_ANSWER_3": "在 WhyGate 获取订阅链接后，打开对应设备的客户端，找到订阅管理或添加订阅功能，粘贴链接并保存，更新节点列表后选择线路连接即可。",
+          "AI_FAQ_QUESTION_4": "旗舰版与基础版的线路有什么不同？",
+          "AI_FAQ_ANSWER_4": "旗舰版使用 IPLC 专线，针对游戏加速和流媒体访问进行优化，并支持全节点原生流媒体解锁。基础版使用普通线路节点池，适合日常浏览。",
+          "AI_FAQ_QUESTION_5": "可以中途更换套餐吗？",
+          "AI_FAQ_ANSWER_5": "可根据当前套餐剩余流量和设备需求申请升级或调整，具体规则与价格差异以实际页面说明为准。团队版还提供定制路由与专属客户经理支持。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xn--vpn-gw2eict26u.com",
+    "host": "xn--vpn-gw2eict26u.com"
+  },
+  "file_hashes": {
+    "index.html": "d6e2f96c77d5ec36de1b2772373df860192f6d33f1661175558a4581a7a0231d",
+    "sitemap.xml": "24066a3858738db708b3e72bf11cbe1bf3cb4b0106d45ca792492139a7377bbe",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "99e5115bbf029206421fc141fb1f902cc2957e5aa9892ad66703076beffed171",
+    "robots.txt": "ae13caee03641079b92eb1cc232d3905b2336bb4e776a7a2913e55e8110616e3",
+    "cdf36ce39a7cc2fa6dafebc336f8bad0.txt": "dcef5ef415635b2a9c86afe2181d4b3622ff182fe1d4ec3add33a269bf1ea112"
+  },
+  "revision": "bc1f25cec271ecc4b20fd0d29fc40b9acd1f67312177ae48e63497e77a842693"
+}
